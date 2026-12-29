@@ -1,0 +1,26 @@
+# Build output and caches (rebuild with build_apk.py / PyInstaller)
+android-client/build/
+windows-client/build/
+windows-client/dist/
+windows-client/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+
+# Signing side files
+*.idsig
+
+# Release binaries live on GitHub Releases, not in the git tree
+dist/*.exe
+dist/*.apk
+dist/*.zip
+
+# Local screenshots / recordings (not part of the repository)
+docs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
